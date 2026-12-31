@@ -1,0 +1,129 @@
+!DOCTYPE html> <!-- Browser ko batata hai ki yeh HTML5 page hai -->
+<html>
+<head> <!-- head mein page ki jaankari hoti hai, jo screen par nahi dikhti -->
+    <!-- UTF-8 se ₹ aur cartoon images sahi dikhti hain -->
+    <meta charset="UTF-8">
+    <!-- viewport se page mobile screen ke hisaab se fit hota hai -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title browser ke tab par dikhta hai -->
+    <title>VibeCheck Shopping</title>
+    <!-- link tag se external CSS file jodi hai -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> <!-- body ke andar ka sab kuch screen par dikhta hai -->
+
+    <!-- NAVBAR: upar wali patti. div ek dabba hai jismein cheezein rakhte hain -->
+    <div class="navbar">
+        <!-- class se CSS mein is element ko pakadte hain -->
+        <h2 class="logo">VibeCheck</h2>
+
+        <!-- Checkbox aur label: mobile par menu kholne ke liye (checkbox hack) -->
+        <!-- label ka for aur checkbox ka id same hona chahiye. &#9776; se teen line wala icon banta hai -->
+        <input type="checkbox" id="menu-check">
+        <label for="menu-check" class="menu-icon">&#9776;</label>
+
+        <!-- ul = unordered list, li = list item, a = link (# matlab abhi khaali link) -->
+        <ul class="links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Cart &#128722;</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </div>
+
+    <!-- BANNER: h1 sabse badi heading, p paragraph -->
+    <div class="banner">
+        <h1>Welcome to VibeCheck!</h1>
+        <p>Your one-stop shop for fashion and accessories.</p>
+    </div>
+
+    <!-- FLASH SALE: 3 dabbe. Har dabbe ki do class hain: box (size) aur box1/2/3 (rang) -->
+    <h2 class="title">Flash Sale</h2>
+    <div class="flash">
+        <div class="box box1"><h3>Under ₹499</h3><p>Today only</p></div>
+        <div class="box box2"><h3>50% OFF</h3><p>On T-Shirts</p></div>
+        <div class="box box3"><h3>Buy 2 Get 1</h3><p>On Accessories</p></div>
+    </div>
+
+    <!-- PRODUCTS: grid ke andar 8 card. Naya product chahiye to ek card copy-paste karo -->
+    <h2 class="title">Our Products</h2>
+    <div class="grid">
+
+        <!-- Ek card: image, naam (h3), jaankari (p), price (span) aur button -->
+        <!-- span chhote text ko alag style dene ke liye hai -->
+        <div class="card">
+            <div class="image">👕</div>
+            <h3>Cotton T-Shirt</h3>
+            <p>Soft cotton, regular fit.</p>
+            <p><span class="price">₹499</span> <span class="old">₹999</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">👖</div>
+            <h3>Blue Jeans</h3>
+            <p>Comfortable for daily use.</p>
+            <p><span class="price">₹999</span> <span class="old">₹1499</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">👗</div>
+            <h3>Summer Dress</h3>
+            <p>Light and stylish.</p>
+            <p><span class="price">₹899</span> <span class="old">₹1299</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">👟</div>
+            <h3>Sports Shoes</h3>
+            <p>Lightweight and strong.</p>
+            <p><span class="price">₹1299</span> <span class="old">₹1999</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🧢</div>
+            <h3>Cap</h3>
+            <p>Simple cap for summer.</p>
+            <p><span class="price">₹199</span> <span class="old">₹349</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🕶️</div>
+            <h3>Sunglasses</h3>
+            <p>Trendy design.</p>
+            <p><span class="price">₹299</span> <span class="old">₹499</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🎧</div>
+            <h3>Headphones</h3>
+            <p>Clear sound quality.</p>
+            <p><span class="price">₹999</span> <span class="old">₹1499</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🎒</div>
+            <h3>Backpack</h3>
+            <p>Good space for books.</p>
+            <p><span class="price">₹699</span> <span class="old">₹999</span></p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- FOOTER: sabse neeche. &copy; se copyright ka nishaan banta hai -->
+    <div class="footer">
+        <p>&copy; 2026 VibeCheck. All rights reserved.</p>
+    </div>
+
+</body>
+</html>

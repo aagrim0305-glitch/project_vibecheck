@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+}
+
+/* Navbar */
+header {
+    background-color: #2874f0;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header input {
+    width: 40%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #ffcc00;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Categories */
+nav {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+nav div {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(120deg, #2874f0, #00bcd4);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    margin: 15px;
+    border-radius: 5px;
+}
+
+.banner h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.banner button {
+    margin-top: 15px;
+}
+
+/* Products */
+.heading {
+    margin: 25px;
+}
+
+.products {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #bbb;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    color: green;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #172337;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    header input {
+        width: 100%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
